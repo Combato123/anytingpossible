@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #14181f;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #2dd4bf;
+  outline-offset: 1px;
+}

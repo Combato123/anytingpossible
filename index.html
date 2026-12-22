@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anyting Possible | Bilingual SOPs &amp; QMS Lite</title>
+  <meta name="description" content="Audit-ready bilingual (English & Spanish) SOPs, QMS Lite digital hubs, and process optimization for San Fernando Valley & Los Angeles businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#14181F',
+            tealbrand: '#0F766E',
+            tealbright: '#2DD4BF',
+            slatebody: '#525B68',
+            rule: '#CBD5E1',
+            darkcanvas: '#0F141C'
+          },
+          fontFamily: {
+            sans: ['Lato', 'Inter', 'Helvetica Neue', 'Arial', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-obsidian font-sans antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-rule">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 shrink-0" aria-label="Anyting Possible Home">
+        <span class="w-8 h-8 border-2 border-obsidian relative inline-flex items-center justify-center rounded-sm">
+          <span class="w-3.5 h-3.5 bg-tealbrand rotate-12 translate-x-1 -translate-y-1 block"></span>
+        </span>
+        <span class="leading-none">
+          <span class="block text-base font-black tracking-wider"><span class="text-tealbrand">A</span>NYT<span class="text-tealbrand">I</span>NG</span>
+          <span class="block text-[10px] font-bold tracking-[0.22em] text-slatebody">POSSIBLE</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-slatebody">
+        <a href="#services" class="hover:text-tealbrand transition" data-i18n="nav_services">Services</a>
+        <a href="#process" class="hover:text-tealbrand transition" data-i18n="nav_process">How It Works</a>
+        <a href="#about" class="hover:text-tealbrand transition" data-i18n="nav_about">About</a>
+        <a href="#contact" class="hover:text-tealbrand transition" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="langToggle" type="button" class="px-3 py-1.5 text-xs font-bold border border-rule rounded-full hover:border-tealbrand hover:text-tealbrand transition" aria-label="Toggle language">
+          ES
+        </button>
+        <a href="#contact" class="hidden sm:inline-block bg-tealbrand text-white text-xs font-bold px-4 py-2 rounded-md hover:opacity-90 transition" data-i18n="cta_discovery">
+          Book Discovery Call
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="bg-slate-50 border-b border-rule py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-tealbrand mb-3" data-i18n="hero_eyebrow">
+            Van Nuys &bull; San Fernando Valley &bull; Greater Los Angeles
+          </p>
+          <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-obsidian leading-tight mb-5" data-i18n="hero_title">
+            Audit-Ready Bilingual SOPs &amp; QMS Lite &mdash; Without Disrupting Your Floor
+          </h1>
+          <p class="text-base sm:text-lg text-slatebody max-w-2xl mb-8" data-i18n="hero_sub">
+            Turn daily routines into clear, repeatable English &amp; Spanish checklists and digital hubs. Built remotely so your team stays focused on customers.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#contact" class="bg-tealbrand text-white font-bold px-6 py-3 rounded-md text-sm hover:opacity-90 transition" data-i18n="hero_cta_primary">
+              Book a Free 15-Min Discovery Call
+            </a>
+            <a href="#services" class="border border-obsidian text-obsidian font-bold px-6 py-3 rounded-md text-sm hover:bg-obsidian hover:text-white transition" data-i18n="hero_cta_secondary">
+              See Packages &amp; Rates
+            </a>
+          </div>
+        </div>
+        <div class="md:col-span-4 bg-white border border-rule rounded-lg p-6 shadow-sm">
+          <h2 class="text-sm font-black uppercase tracking-wider text-obsidian mb-4" data-i18n="trust_heading">Why Local Teams Choose Us</h2>
+          <ul class="space-y-3 text-sm text-slatebody">
+            <li class="flex gap-2"><span class="text-tealbrand font-black">&#10003;</span><span data-i18n="trust_1">8 Years Medtronic Quality &amp; Regulatory Compliance</span></li>
+            <li class="flex gap-2"><span class="text-tealbrand font-black">&#10003;</span><span data-i18n="trust_2">100% Digital &amp; Remote Intake</span></li>
+            <li class="flex gap-2"><span class="text-tealbrand font-black">&#10003;</span><span data-i18n="trust_3">Bilingual EN/ES at 8th-Grade Reading Level</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Rate Cards -->
+    <section id="services" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-2xl sm:text-3xl font-black text-obsidian mb-3" data-i18n="services_title">Services &amp; Draft Rate Cards</h2>
+          <p class="text-slatebody text-sm sm:text-base" data-i18n="services_sub">Transparent flat-rate packages designed for clinics, pharmacies, service trades, and growing teams.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="border border-rule rounded-lg p-6 flex flex-col">
+            <span class="text-xs font-bold uppercase tracking-wider text-tealbrand mb-2" data-i18n="pkg1_tag">Starter</span>
+            <h3 class="text-xl font-black mb-2" data-i18n="pkg1_title">Custom SOP Starter Pack</h3>
+            <p class="text-2xl font-black text-obsidian mb-4">$1,500 &ndash; $2,500</p>
+            <p class="text-sm text-slatebody mb-4" data-i18n="pkg1_desc">3 to 5 bilingual (EN/ES) SOPs for core daily routines like intake, station turnover, closing checklists, and equipment logs. Includes 1 remote intake session &amp; 1 revision round.</p>
+            <p class="mt-auto text-xs font-bold text-slatebody pt-4 border-t border-rule" data-i18n="pkg1_time">Turnaround: 7&ndash;10 business days</p>
+          </div>
+          <div class="border-2 border-tealbrand rounded-lg p-6 flex flex-col bg-slate-50">
+            <span class="text-xs font-bold uppercase tracking-wider text-tealbrand mb-2" data-i18n="pkg2_tag">Most Popular</span>
+            <h3 class="text-xl font-black mb-2" data-i18n="pkg2_title">&ldquo;QMS Lite&rdquo; Digital Hub</h3>
+            <p class="text-2xl font-black text-obsidian mb-4">$3,500 &ndash; $5,500</p>
+            <p class="text-sm text-slatebody mb-4" data-i18n="pkg2_desc">View-only Google Workspace or Microsoft 365 SOP Hub with 8&ndash;10 bilingual SOPs, folder taxonomy, 2-click bookmarking setup, and a 30-min team walkthrough.</p>
+            <p class="mt-auto text-xs font-bold text-slatebody pt-4 border-t border-rule" data-i18n="pkg2_time">Turnaround: 2&ndash;3 weeks</p>
+          </div>
+          <div class="border border-rule rounded-lg p-6 flex flex-col">
+            <span class="text-xs font-bold uppercase tracking-wider text-tealbrand mb-2" data-i18n="pkg3_tag">Compliance</span>
+            <h3 class="text-xl font-black mb-2" data-i18n="pkg3_title">Process Optimization &amp; Readiness</h3>
+            <p class="text-2xl font-black text-obsidian mb-4" data-i18n="pkg3_price">Starting at $4,500</p>
+            <p class="text-sm text-slatebody mb-4" data-i18n="pkg3_desc">Root-cause CAPA/Kaizen workflow audit, bottleneck report, verification checklists, and a structured SOP remediation roadmap for audits and inspections.</p>
+            <p class="mt-auto text-xs font-bold text-slatebody pt-4 border-t border-rule" data-i18n="pkg3_time">Turnaround: 3&ndash;4 weeks</p>
+          </div>
+        </div>
+        <div class="mt-8 bg-slate-50 border border-rule rounded-lg p-5 text-sm text-slatebody flex flex-wrap gap-x-8 gap-y-2">
+          <span><strong class="text-obsidian" data-i18n="addon_sop">Extra Bilingual SOP:</strong> $350&ndash;$500</span>
+          <span><strong class="text-obsidian" data-i18n="addon_retainer">Quarterly Maintenance:</strong> $400&ndash;$750/mo</span>
+          <span><strong class="text-obsidian" data-i18n="addon_rush">Rush Turnaround:</strong> +25%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="process" class="py-16 sm:py-20 bg-slate-50 border-y border-rule">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl sm:text-3xl font-black text-obsidian mb-10" data-i18n="process_title">How It Works (Zero On-Site Disruption)</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white border border-rule rounded-lg p-6">
+            <span class="text-2xl font-black text-tealbrand block mb-2">01</span>
+            <h3 class="text-lg font-black mb-2" data-i18n="step1_title">Quick Remote Intake</h3>
+            <p class="text-sm text-slatebody" data-i18n="step1_desc">Send a short phone video, screen recording, or hop on a remote discovery call. No consultants blocking your floor.</p>
+          </div>
+          <div class="bg-white border border-rule rounded-lg p-6">
+            <span class="text-2xl font-black text-tealbrand block mb-2">02</span>
+            <h3 class="text-lg font-black mb-2" data-i18n="step2_title">Bilingual Drafting &amp; QA</h3>
+            <p class="text-sm text-slatebody" data-i18n="step2_desc">We write clear, action-first English and Spanish SOPs at an 8th-grade reading level and review every step with you.</p>
+          </div>
+          <div class="bg-white border border-rule rounded-lg p-6">
+            <span class="text-2xl font-black text-tealbrand block mb-2">03</span>
+            <h3 class="text-lg font-black mb-2" data-i18n="step3_title">Launch Your QMS Lite Hub</h3>
+            <p class="text-sm text-slatebody" data-i18n="step3_desc">Receive a clean, view-only library on Google Workspace or Microsoft 365 that staff can open in two clicks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Founder -->
+    <section id="about" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <h2 class="text-2xl sm:text-3xl font-black text-obsidian mb-4" data-i18n="about_title">About Founder Jake Moran</h2>
+        <p class="text-slatebody text-base leading-relaxed mb-4" data-i18n="about_p1">
+          Anyting Possible brings eight years of Quality &amp; Regulatory Compliance experience from Medtronic Minimed directly to local clinics, pharmacies, service trades, and growing teams across the San Fernando Valley and Greater Los Angeles.
+        </p>
+        <p class="text-slatebody text-base leading-relaxed" data-i18n="about_p2">
+          With a B.S. in Bioengineering from UC Merced and hands-on expertise in CAPA root-cause remediation and Kaizen workflow design, our mission is simple: help your team train faster, cut repeat errors, and stay audit-ready without corporate bloat.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact & Intake -->
+    <section id="contact" class="py-16 sm:py-20 bg-darkcanvas text-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10">
+        <div class="md:col-span-5">
+          <h2 class="text-2xl sm:text-3xl font-black mb-4" data-i18n="contact_title">Start With a Free 15-Min Discovery Call</h2>
+          <p class="text-slate-300 text-sm mb-6" data-i18n="contact_sub">Tell us which daily routine causes the most headaches. We will reply within one business day.</p>
+          <div class="space-y-3 text-sm">
+            <p><strong class="text-tealbright" data-i18n="label_phone">Phone:</strong> <a href="tel:+18182331899" class="underline hover:text-tealbright">(818) 233-1899</a></p>
+            <p><strong class="text-tealbright" data-i18n="label_email">Email:</strong> <a href="mailto:jake@anytingpossible.com" class="underline hover:text-tealbright">jake@anytingpossible.com</a></p>
+            <p><strong class="text-tealbright" data-i18n="label_area">Service Area:</strong> Van Nuys / San Fernando Valley &amp; Greater Los Angeles</p>
+          </div>
+        </div>
+        <form id="intakeForm" class="md:col-span-7 bg-slate-900/60 border border-slate-700 rounded-lg p-6 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold mb-1" for="name" data-i18n="form_name">Name</label>
+              <input id="name" name="name" type="text" required class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1" for="business" data-i18n="form_business">Business Type</label>
+              <input id="business" name="business" type="text" required class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold mb-1" for="teamSize" data-i18n="form_team">Team Size</label>
+              <input id="teamSize" name="teamSize" type="text" placeholder="e.g. 5–15" class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1" for="prefLang" data-i18n="form_lang">Preferred Language</label>
+              <select id="prefLang" name="prefLang" class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm">
+                <option value="EN">English</option>
+                <option value="ES">Español</option>
+                <option value="BOTH">English &amp; Español</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1" for="contactInfo" data-i18n="form_contact">Phone or Email</label>
+            <input id="contactInfo" name="contactInfo" type="text" required class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold mb-1" for="painPoint" data-i18n="form_pain">Primary Pain Point</label>
+            <textarea id="painPoint" name="painPoint" rows="3" required class="w-full px-3 py-2 rounded bg-slate-800 border border-slate-600 text-white text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-tealbright text-darkcanvas font-black py-3 rounded-md text-sm hover:opacity-90 transition" data-i18n="form_submit">
+            Send Inquiry
+          </button>
+          <p id="formMessage" class="text-xs text-tealbright hidden"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-400 text-xs py-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between gap-4">
+      <p>&copy; 2026 Anyting Possible &bull; Process &amp; Bilingual SOP Systems (English / Espa&ntilde;ol)</p>
+      <p data-i18n="footer_disclaimer">Operational consulting only; not legal, financial, or clinical advice.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
