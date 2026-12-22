@@ -1,0 +1,84 @@
+/* Anyting Possible — v2.1 Architectural Precision Stylesheet */
+:root {
+  --obsidian-slate: #14181F;
+  --surgical-teal: #0F766E;
+  --luminous-teal: #2DD4BF;
+  --muted-slate: #525B68;
+  --spec-rule: #CBD5E1;
+  --surface-light: #F8FAFC;
+  --dark-canvas: #0F141C;
+  --dark-divider: #263040;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: var(--obsidian-slate);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Subtle architectural engineering grid on dark surfaces */
+.arch-grid-dark {
+  background-color: #0F141C;
+  background-image:
+    linear-gradient(to right, rgba(38, 48, 64, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 48, 64, 0.45) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle specification grid on light slate surfaces */
+.arch-grid-light {
+  background-color: #F8FAFC;
+  background-image:
+    linear-gradient(to right, rgba(203, 213, 225, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 213, 225, 0.35) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Technical datum badge styling */
+.spec-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  letter-spacing: 0.06em;
+}
+
+/* Accessible high-contrast focus rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--luminous-teal);
+  outline-offset: 2px;
+}
+
+/* Smooth tab & checklist transitions */
+.industry-tab[aria-selected="true"] {
+  background-color: var(--obsidian-slate);
+  color: #FFFFFF;
+  border-color: var(--obsidian-slate);
+  box-shadow: 0 4px 14px rgba(20, 24, 31, 0.12);
+}
+
+.sop-step-checked {
+  background-color: rgba(15, 118, 110, 0.07);
+  border-color: rgba(15, 118, 110, 0.35);
+}
+
+.sop-step-checked .step-text {
+  text-decoration: line-through;
+  opacity: 0.72;
+}
+
+/* Custom subtle pulse on availability indicator */
+@keyframes pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.65; }
+}
+
+.live-dot {
+  animation: pulse-dot 2.4s ease-in-out infinite;
+}
